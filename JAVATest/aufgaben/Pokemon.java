@@ -28,6 +28,7 @@ public class Pokemon {
         boolean arenaBetreten = level >= 15 && hatPokedex == true;
         boolean heilenMoeglich = heilTraenke > 0 && hp < maximalKP;
 
+        System.out.println(pokemonName);
         System.out.println();
         System.out.println("*****AUFGABE 2*****");
         System.out.println("a) mehr als 50 KP: " + a);
@@ -78,14 +79,11 @@ public class Pokemon {
         istVergiftet = false;
         istParalysiert = false;
 
+
         boolean ligabereit = orden >= 8 && level >= 50 && hp >= 70 && !istVergiftet && !istParalysiert && (heilTraenke >= 5 || hp == maximalKP);
-        System.out.println("a) ligaBereit = " + ligabereit);
-        System.out.println("b) ligaBereit = " + ligabereit);
-        System.out.println("c) ligaBereit = " + ligabereit);
-        System.out.println("d) ligaBereit = " + ligabereit);
-        System.out.println("e) ligaBereit = " + ligabereit);
-        System.out.println("f) ligaBereit = " + ligabereit);
+        System.out.println("ligaBereit = " + ligabereit);
     }
+
         public static void main(String[] args) {
         chart1();
     }
