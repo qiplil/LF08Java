@@ -1,6 +1,6 @@
 package aufgaben;
 
-public class Aufg3 {
+public class Abenteur {
 // ==========================================================
 // KAPITEL 1: DIE PRÜFUNGEN DER WHILE-SCHLEIFE
 // ==========================================================
@@ -50,7 +50,7 @@ public class Aufg3 {
         System.out.println("Die Gilde besitzt insgesamt: " + summe + " Goldmünzen.");
     }
 
-    public static void quest6() {                   // QUEST 6: DAS TRAINING DES HEROES                        
+    public static void quest6() {                   // QUEST 6: DAS TRAINING DES HEROES
         int hexp = 0;
         int round = 1;
         boolean Training = true;
@@ -297,7 +297,7 @@ public class Aufg3 {
         }
     }
 
-    public static void quest26() {                  //QUEST 26: DAS RUNENQUADRAT
+    public static void quest26() {                  // QUEST 26: DAS RUNENQUADRAT
         int rows = 7;
         for (int i = 1; i <= rows; i++) {
             for (int j = 1; j <= rows; j++) {
@@ -431,15 +431,16 @@ public class Aufg3 {
             System.out.println("XP: " + xp);
 
             if (hp <= 0) {
-                System.out.println("YOU DEAD ITS THE END");
+                System.out.println("YOU DEAD! ITS THE END");
                 break;
             }
 
-        if (hp > 0 && xp >= 60) {
-            System.out.println("Der Held verließ den Kerker");
-        } else if (hp > 0) {
-            System.out.println("Der Held überlebte den Kerker.");
-        }
+        if (hp > 0 && i != 20) {
+            System.out.println("Hero going to next Room");
+        } 
+        if (hp > 0 && i == 20) {
+            System.out.println("Hero survive!");
+        } 
         }
     }
 
