@@ -110,7 +110,6 @@ public class Abenteur {
         }
         System.out.println("Die Quersumme von 9876 ist: " + summe);
     }
-
 // ==========================================================
 // KAPITEL 2: DIE PRÜFUNGEN DER DO-WHILE-SCHLEIFE
 // ==========================================================
@@ -213,7 +212,6 @@ public class Abenteur {
         } while (hppaladin > 0);
         System.out.println("THE END: dien Paladin wurde besiegt!");
     }
-
 // ==========================================================
 // KAPITEL 3: DIE PRÜFUNGEN DER FOR-SCHLEIFE
 // ==========================================================
