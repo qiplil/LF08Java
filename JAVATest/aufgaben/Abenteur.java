@@ -1,3 +1,5 @@
+// 
+
 package aufgaben;
 
 public class Abenteur {
