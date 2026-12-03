@@ -89,5 +89,37 @@ public class Zombie {
         */
 
         // Aufgabe 7
+        /* 
+        if (!istInfiziert) {
+            System.out.println("Human detected...");
+        } else {
+            System.out.println("Zombie detected!");
+        }
+        */
+
+        // Aufgabe 8
+        /*
+        String zombieTyp = "Programmierer";
+
+        if (zombieTyp.equals("Standart")) {
+            System.out.println("Usual Zombie find");
+        } else if (zombieTyp.equals("Sprinter")) {
+            System.out.println("Fast zombie");
+        } else if (zombieTyp.equals("Programmierer")) {
+            System.out.println("Zombie proger");
+        } else if (zombieTyp.equals("Manager")) {
+            System.out.println("Manager zombdie");
+        } else if (zombieTyp.equals("Prartikant")) {
+            System.out.println("Zobie delet server");
+        } else if (zombieTyp.equals("Endboss")) {
+            System.out.println("Old Zombie");
+        } else {
+            System.out.println("Unknowen zombie type");
+        }
+        */
+
+        // Aufgabe 9
+
+        // WORK IN PROGRESS
     } 
 }
